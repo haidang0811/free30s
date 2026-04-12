@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# Redirect www -> non-www
+RewriteCond %{HTTP_HOST} ^www\.free30s\.com$ [NC]
+RewriteRule ^(.*)$ https://free30s.com/$1 [L,R=301]
+
+# Rewrite vào public/
+RewriteRule ^$ public/ [L]
+RewriteRule (.*) public/$1 [L]

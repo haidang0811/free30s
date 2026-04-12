@@ -1,0 +1,72 @@
+
+body.voyager {
+  -webkit-font-smoothing: auto;
+  -moz-osx-font-smoothing: auto;
+}
+
+.voyager, .voyager .content-container,
+.voyager table th, .voyager table td,
+.voyager .form-control, .voyager label {
+  color: #111827 !important;   /* Đậm hơn */
+  font-weight: 500;            /* 500–600 tùy mắt */
+}
+
+
+/* Label & form */
+.voyager label { color: #111827; font-weight: 600; }
+.voyager .form-control {
+  color: #111827;
+  border-color: #cbd5e1;
+}
+.voyager .form-control::placeholder { color: #64748b; }
+
+/* Bảng */
+.voyager table th, .voyager table td {
+  color: #1f2937 !important;
+}
+.voyager .table > thead > tr > th {
+  font-weight: 600;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+/* Text “muted” của Voyager/Bootstrap làm mờ – cho đậm hơn */
+.voyager .text-muted { color: #4b5563 !important; }
+
+/* ========== SIDEBAR (menu trái) ========== */
+
+/* Trạng thái bình thường: KHÔNG dùng !important để còn đổi màu khi hover/active */
+.voyager .side-menu .navbar-nav > li > a {
+  color: #cbd5e1;                 /* xám nhạt */
+  background: transparent;
+  transition: color .15s ease, background .15s ease;
+}
+
+/* Icon trong menu */
+.voyager .side-menu .navbar-nav > li > a .icon,
+.voyager .side-menu .navbar-nav > li > a [class^="voyager-"],
+.voyager .side-menu .navbar-nav > li > a [class*=" voyager-"] {
+  color: inherit;                  /* ăn theo màu của <a> */
+}
+
+/* Trạng thái hover + active + open: để ở SAU cùng, có thể dùng !important ở đây */
+.voyager .side-menu .navbar-nav > li > a:hover,
+.voyager .side-menu .navbar-nav > li.active > a,
+.voyager .side-menu .navbar-nav > li.open > a {
+  color: #ffffff !important;
+  background: rgba(255,255,255,0.08) !important; /* hoặc #0ea5e9 nếu muốn xanh */
+}
+
+/* Mũi tên/caret cũng đổi màu theo */
+.voyager .side-menu .navbar-nav > li > a .caret {
+  border-top-color: currentColor;
+  border-bottom-color: currentColor;
+}
+
+
+/* Badge, small, help text để bớt nhạt */
+.voyager .badge, .voyager small, .voyager .help-block {
+  color: #374151 !important;
+}
+
+/* Nút – tăng tương phản nhẹ */
+.voyager .btn { font-weight: 600; }
